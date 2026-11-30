@@ -463,8 +463,8 @@
       "2026-01-15",
       "2026-10-04"
     ],
-    "as_of_date": "2026-11-27",
-    "compound_seed": 44821.66049786376,
+    "as_of_date": "2026-11-30",
+    "compound_seed": 44838.922497863765,
     "compound_reference_seed": 44821.66049786376,
     "compound_profit_rate": 0.7,
     "compound_loss_rate": 0.2,
@@ -860,14 +860,9 @@
         }
       }
     },
-    "compound_trading_days": 34,
+    "compound_trading_days": 35,
     "cash_snapshot_date": "2026-10-28",
     "compound_settlements": [
-      {
-        "trade_date": "2026-11-23",
-        "settlement_date": "2026-11-30",
-        "pnl": 24.66
-      },
       {
         "trade_date": "2026-11-27",
         "settlement_date": "2026-12-04",
@@ -881,10 +876,10 @@
     ],
     "pending_buy": {
       "round": 6,
-      "quantity": 4,
-      "target_price": 37.89,
-      "order_date": "2026-11-30",
-      "basis_date": "2026-11-27",
+      "quantity": 3,
+      "target_price": 40.99,
+      "order_date": "2026-12-01",
+      "basis_date": "2026-11-30",
       "mode": "AG",
       "buy_threshold": 3.6,
       "sell_threshold": 3.5,
