@@ -2953,8 +2953,8 @@
           "quote_at": "2026-11-30T23:31:40+09:00",
           "received_at": "2026-11-30T23:31:40.717254+09:00",
           "detected_at": "2026-11-30T23:31:41.114987+09:00",
-          "status": "SENDING",
-          "broker_order_id": null,
+          "status": "ACCEPTED",
+          "broker_order_id": "384563",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
           "cumulative_fee": "0"
@@ -2985,7 +2985,7 @@
         "owner_boot_id": "602087613316654719f9d91e290f92b46773991b8518bb5b",
         "session_date": "2026-11-30",
         "breakout_pct": "1.5",
-        "status": "SENDING",
+        "status": "ACCEPTED",
         "armed_at": "2026-11-30T18:37:56.047216+09:00",
         "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
         "order_intent_id": "948f6f7997479210ec8520e8f3f448adf4d1d070db1c52bdeceeafc0afa998f3",
@@ -3008,10 +3008,24 @@
           "expected_regular_open": "39.0100",
           "reason": "PASS"
         },
-        "submitted_at": "2026-11-30T23:31:46.033195+09:00"
+        "submitted_at": "2026-11-30T23:31:46.033195+09:00",
+        "order_no": "384563",
+        "accepted_at": "2026-11-30T23:31:49.231488+09:00",
+        "dispatch_price_check": {
+          "stage": "HTTP_DISPATCH",
+          "checked_at": "2026-11-30T23:31:49.170521+09:00",
+          "quote_at": "2026-11-30T23:31:48+09:00",
+          "received_at": "2026-11-30T23:31:49.125672+09:00",
+          "last_price": "39.7250",
+          "trigger_price": "39.5951500",
+          "reserve_price": "43.593000",
+          "regular_open": "39.0100",
+          "expected_regular_open": "39.0100",
+          "reason": "PASS"
+        }
       }
     },
-    "mixed_updated_at": "2026-11-30T23:31:46.033200+09:00",
+    "mixed_updated_at": "2026-11-30T23:31:49.231506+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
