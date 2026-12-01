@@ -3132,7 +3132,7 @@
           "other_currency_collateral": "0.0000"
         }
       },
-      "unallocated_cost_cash": "0.540",
+      "unallocated_cost_cash": "289.4928500",
       "fee_source": "configured_reserve",
       "atr_breakout_test": {
         "id": "c475e357c2911db33981acd16221dff7e5e7194c2991ab50",
@@ -3146,7 +3146,7 @@
         "reason": "OWNER_BOOT_CHANGED"
       }
     },
-    "mixed_updated_at": "2026-12-01T23:38:51.830602+09:00",
+    "mixed_updated_at": "2026-12-01T23:39:09.648953+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
