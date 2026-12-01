@@ -3135,18 +3135,16 @@
       "unallocated_cost_cash": "289.4928500",
       "fee_source": "configured_reserve",
       "atr_breakout_test": {
-        "id": "c475e357c2911db33981acd16221dff7e5e7194c2991ab50",
-        "owner_boot_id": "71e5c24414ca90ce2e74c6e9f1260f23ad3ca027a84d6d98",
+        "id": "22631304b12b1552f0e2d651cebcaf963dc86aac72a2e326",
+        "owner_boot_id": "f7d24c75047f14d06b690af461488a06fb66b6880b66e7f7",
         "session_date": "2026-12-01",
         "breakout_pct": "1.5",
-        "status": "DISARMED",
-        "armed_at": "2026-12-01T18:31:44.145568+09:00",
-        "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
-        "ended_at": "2026-12-01T23:38:40.743487+09:00",
-        "reason": "OWNER_BOOT_CHANGED"
+        "status": "ARMED",
+        "armed_at": "2026-12-01T23:39:27.936600+09:00",
+        "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99"
       }
     },
-    "mixed_updated_at": "2026-12-01T23:39:14.373334+09:00",
+    "mixed_updated_at": "2026-12-01T23:39:27.936600+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
