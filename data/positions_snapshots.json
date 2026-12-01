@@ -2992,8 +2992,8 @@
           "position_key": "ATR:2026-11-30",
           "round": 1,
           "event": "ATR_EXIT",
-          "status": "SENDING",
-          "broker_order_id": null,
+          "status": "ACCEPTED",
+          "broker_order_id": "759087",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
           "cumulative_fee": "0"
@@ -3031,7 +3031,7 @@
         "reason": "OWNER_BOOT_CHANGED"
       }
     },
-    "mixed_updated_at": "2026-12-01T18:31:19.130896+09:00",
+    "mixed_updated_at": "2026-12-01T18:31:23.169515+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
