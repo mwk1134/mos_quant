@@ -3139,12 +3139,14 @@
         "owner_boot_id": "71e5c24414ca90ce2e74c6e9f1260f23ad3ca027a84d6d98",
         "session_date": "2026-12-01",
         "breakout_pct": "1.5",
-        "status": "ARMED",
+        "status": "DISARMED",
         "armed_at": "2026-12-01T18:31:44.145568+09:00",
-        "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99"
+        "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
+        "ended_at": "2026-12-01T23:38:40.743487+09:00",
+        "reason": "OWNER_BOOT_CHANGED"
       }
     },
-    "mixed_updated_at": "2026-12-01T23:34:34.405016+09:00",
+    "mixed_updated_at": "2026-12-01T23:38:51.830602+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
