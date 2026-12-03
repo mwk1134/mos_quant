@@ -912,9 +912,9 @@
     }
   },
   "KMW2": {
-    "available_cash": 41167.94415,
+    "available_cash": 53866.29335,
     "processed_seed_dates": [],
-    "as_of_date": "2026-12-02",
+    "as_of_date": "2026-12-03",
     "compound_seed": 83546.45925811768,
     "compound_reference_seed": 83130.65925811768,
     "compound_profit_rate": 0.7,
@@ -1218,7 +1218,7 @@
         ]
       },
       "r2": {
-        "cash": "4616.36609135742258",
+        "cash": "17314.71529135742258",
         "lots": [
           {
             "lot_id": "R2:2026-11-12",
@@ -1393,7 +1393,7 @@
           {
             "lot_id": "R2:2026-11-19",
             "strategy": "R2",
-            "shares": 122,
+            "shares": 0,
             "entered_shares": 122,
             "entry_date": "2026-11-19",
             "entry_price": "45.3000",
@@ -1421,7 +1421,7 @@
             },
             "round": 6,
             "entry_notional": "5526.6000",
-            "remaining_cost": "5554.2330000",
+            "remaining_cost": "0E-7",
             "entry_fee_source": "CONFIGURED_RESERVE"
           },
           {
@@ -1495,7 +1495,7 @@
           {
             "lot_id": "R2:2026-12-02",
             "strategy": "R2",
-            "shares": 146,
+            "shares": 0,
             "entered_shares": 146,
             "entry_date": "2026-12-02",
             "entry_price": "42.1000",
@@ -1524,7 +1524,7 @@
             },
             "round": 7,
             "entry_notional": "6146.6000",
-            "remaining_cost": "6177.3330000",
+            "remaining_cost": "0E-7",
             "entry_fee_source": "CONFIGURED_RESERVE"
           }
         ],
@@ -1558,6 +1558,59 @@
               "strategy_id": "dongpa_modified"
             },
             "sale_intent_id": "a9d31436dca139a0c6fbb3d93beaa43f764380f6b0f176a34c5fd1d985022c6c"
+          },
+          {
+            "settlement_date": "2026-12-10",
+            "profit_loss": "226.3588000",
+            "frozen_rules": {
+              "buy_multiplier": "1.035",
+              "sell_multiplier": "1.011",
+              "max_holding_days": 35,
+              "round_weights": [
+                "0.049",
+                "0.127",
+                "0.23",
+                "0.257",
+                "0.028",
+                "0.169",
+                "0.14"
+              ],
+              "profit_reflection_rate": "0.72",
+              "loss_reflection_rate": "0.213",
+              "reference_seed_renewal_days": 10,
+              "settlement_delay_days": 7,
+              "mode": "SF",
+              "ma_aligned": false,
+              "strategy_id": "dongpa_modified"
+            },
+            "sale_intent_id": "7b12edb70d128334fb00a9caff6cadface5c8e60494ae93346dc047cd14be440"
+          },
+          {
+            "settlement_date": "2026-12-10",
+            "profit_loss": "740.4244000",
+            "frozen_rules": {
+              "buy_multiplier": "1.036",
+              "sell_multiplier": "1.035",
+              "max_holding_days": 7,
+              "round_weights": [
+                "0.062",
+                "0.134",
+                "0.118",
+                "0.148",
+                "0.15",
+                "0.182",
+                "0.186",
+                "0.02"
+              ],
+              "profit_reflection_rate": "0.72",
+              "loss_reflection_rate": "0.213",
+              "reference_seed_renewal_days": 10,
+              "settlement_delay_days": 7,
+              "mode": "AG",
+              "ma_aligned": false,
+              "strategy_id": "dongpa_modified"
+            },
+            "sale_intent_id": "ee74bb56b73035949b2b16c732f7582c2533c6661c1d856bbc9b5116e83bbe63"
           }
         ],
         "mode": "SF"
@@ -3341,7 +3394,7 @@
           "position_key": "R2:2026-11-12",
           "round": 1,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "2025851",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
@@ -3360,7 +3413,7 @@
           "position_key": "R2:2026-11-13",
           "round": 2,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "2026096",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
@@ -3379,7 +3432,7 @@
           "position_key": "R2:2026-11-16",
           "round": 3,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "2026320",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
@@ -3398,7 +3451,7 @@
           "position_key": "R2:2026-11-17",
           "round": 4,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "2026547",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
@@ -3417,7 +3470,7 @@
           "position_key": "R2:2026-11-18",
           "round": 5,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "2026744",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
@@ -3436,11 +3489,13 @@
           "position_key": "R2:2026-11-19",
           "round": 6,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "FILLED",
           "broker_order_id": "2026923",
-          "cumulative_quantity": 0,
-          "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_quantity": 122,
+          "cumulative_notional": "5809.6400",
+          "cumulative_fee": "29.0482000",
+          "realized_profit_loss": "226.3588000",
+          "fee_source": "CONFIGURED_RESERVE"
         },
         "ee74bb56b73035949b2b16c732f7582c2533c6661c1d856bbc9b5116e83bbe63": {
           "intent_id": "ee74bb56b73035949b2b16c732f7582c2533c6661c1d856bbc9b5116e83bbe63",
@@ -3455,12 +3510,14 @@
           "position_key": "R2:2026-12-02",
           "round": 7,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "FILLED",
           "broker_order_id": "2181556",
-          "cumulative_quantity": 0,
-          "cumulative_notional": "0",
-          "cumulative_fee": "0",
-          "pre_dispatch_checked_at": "2026-12-03T21:57:36.593458+09:00"
+          "cumulative_quantity": 146,
+          "cumulative_notional": "6952.5200",
+          "cumulative_fee": "34.7626000",
+          "pre_dispatch_checked_at": "2026-12-03T21:57:36.593458+09:00",
+          "realized_profit_loss": "740.4244000",
+          "fee_source": "CONFIGURED_RESERVE"
         },
         "acb2ce679a8d4e28a05f8c856bd69161a9407ac88e134cd0871f9cc1bed389f0": {
           "intent_id": "acb2ce679a8d4e28a05f8c856bd69161a9407ac88e134cd0871f9cc1bed389f0",
@@ -3497,7 +3554,7 @@
             "ma_aligned": false,
             "strategy_id": "dongpa_modified"
           },
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "2181731",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
@@ -3543,7 +3600,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-04T05:59:23.190893+09:00",
+    "mixed_updated_at": "2026-12-04T06:02:00.791877+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
