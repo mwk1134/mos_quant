@@ -4337,7 +4337,7 @@
     },
     "pending_buy": {
       "round": 8,
-      "quantity": 8,
+      "quantity": 10,
       "target_price": 43.62,
       "order_date": "2026-12-03",
       "basis_date": "2026-12-02",
