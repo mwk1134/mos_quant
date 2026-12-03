@@ -3420,8 +3420,8 @@
           "position_key": "R2:2026-11-19",
           "round": 6,
           "event": "R2_EXIT",
-          "status": "SENDING",
-          "broker_order_id": null,
+          "status": "ACCEPTED",
+          "broker_order_id": "2026923",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
           "cumulative_fee": "0"
@@ -3466,7 +3466,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-03T18:02:49.136578+09:00",
+    "mixed_updated_at": "2026-12-03T18:02:51.701654+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
