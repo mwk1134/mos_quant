@@ -446,14 +446,14 @@
       "max_hold_days": 35,
       "strategy_name": "기본"
     },
-    "available_cash": 791.94958770752,
+    "available_cash": 180.74958770752,
     "processed_seed_dates": [
       "2025-12-22",
       "2026-01-15",
       "2026-10-04"
     ],
-    "as_of_date": "2026-12-03",
-    "compound_seed": 44838.922497863765,
+    "as_of_date": "2026-12-04",
+    "compound_seed": 44850.44449786376,
     "compound_reference_seed": 44821.66049786376,
     "compound_profit_rate": 0.7,
     "compound_loss_rate": 0.2,
@@ -871,22 +871,21 @@
           "notional": "142.8600",
           "fees": "0",
           "position_key": "6_2026-12-02"
+        },
+        "2026-12-04:2818574": {
+          "trade_date": "2026-12-04",
+          "side": "BUY",
+          "quantity": 16,
+          "notional": "611.2000",
+          "fees": "0",
+          "position_key": "5_2026-12-04",
+          "recommended_quantity": 16
         }
       }
     },
-    "compound_trading_days": 38,
+    "compound_trading_days": 39,
     "cash_snapshot_date": "2026-10-28",
     "compound_settlements": [
-      {
-        "trade_date": "2026-11-27",
-        "settlement_date": "2026-12-04",
-        "pnl": 11.91
-      },
-      {
-        "trade_date": "2026-11-27",
-        "settlement_date": "2026-12-04",
-        "pnl": 4.55
-      },
       {
         "trade_date": "2026-12-03",
         "settlement_date": "2026-12-10",
@@ -898,12 +897,23 @@
         "pnl": 16.56
       }
     ],
-    "pending_buy": {
+    "5_2026-12-04": {
+      "mode": "AG",
+      "buy_threshold": 3.6,
+      "sell_threshold": 3.5,
+      "max_hold_days": 7,
+      "strategy_name": "기본",
       "round": 5,
-      "quantity": 16,
-      "target_price": 49.33,
-      "order_date": "2026-12-04",
-      "basis_date": "2026-12-03",
+      "shares": 16,
+      "buy_price": 38.2,
+      "amount": 611.2
+    },
+    "pending_buy": {
+      "round": 6,
+      "quantity": 4,
+      "target_price": 39.57,
+      "order_date": "2026-12-07",
+      "basis_date": "2026-12-04",
       "mode": "AG",
       "buy_threshold": 3.6,
       "sell_threshold": 3.5,
