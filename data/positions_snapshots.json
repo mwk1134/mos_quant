@@ -912,9 +912,9 @@
     }
   },
   "KMW2": {
-    "available_cash": 53866.29335,
+    "available_cash": 48606.72635,
     "processed_seed_dates": [],
-    "as_of_date": "2026-12-03",
+    "as_of_date": "2026-12-04",
     "compound_seed": 83546.45925811768,
     "compound_reference_seed": 83130.65925811768,
     "compound_profit_rate": 0.7,
@@ -1218,7 +1218,7 @@
         ]
       },
       "r2": {
-        "cash": "17314.71529135742258",
+        "cash": "12055.14829135742258",
         "lots": [
           {
             "lot_id": "R2:2026-11-12",
@@ -1525,6 +1525,41 @@
             "round": 7,
             "entry_notional": "6146.6000",
             "remaining_cost": "0E-7",
+            "entry_fee_source": "CONFIGURED_RESERVE"
+          },
+          {
+            "lot_id": "R2:2026-12-04",
+            "strategy": "R2",
+            "shares": 137,
+            "entered_shares": 137,
+            "entry_date": "2026-12-04",
+            "entry_price": "38.2000",
+            "entry_fee": "26.1670000",
+            "frozen_rules": {
+              "buy_multiplier": "1.036",
+              "sell_multiplier": "1.035",
+              "max_holding_days": 7,
+              "round_weights": [
+                "0.062",
+                "0.134",
+                "0.118",
+                "0.148",
+                "0.15",
+                "0.182",
+                "0.186",
+                "0.02"
+              ],
+              "profit_reflection_rate": "0.72",
+              "loss_reflection_rate": "0.213",
+              "reference_seed_renewal_days": 10,
+              "settlement_delay_days": 7,
+              "mode": "AG",
+              "ma_aligned": false,
+              "strategy_id": "dongpa_modified"
+            },
+            "round": 6,
+            "entry_notional": "5233.4000",
+            "remaining_cost": "5259.5670000",
             "entry_fee_source": "CONFIGURED_RESERVE"
           }
         ],
@@ -3548,7 +3583,7 @@
           "position_key": "R2:2026-11-12",
           "round": 1,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "2816750",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
@@ -3567,7 +3602,7 @@
           "position_key": "R2:2026-11-13",
           "round": 2,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "2816948",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
@@ -3586,7 +3621,7 @@
           "position_key": "R2:2026-11-16",
           "round": 3,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "2817273",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
@@ -3605,7 +3640,7 @@
           "position_key": "R2:2026-11-17",
           "round": 4,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "2817566",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
@@ -3624,7 +3659,7 @@
           "position_key": "R2:2026-11-18",
           "round": 5,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "2817721",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
@@ -3665,11 +3700,12 @@
             "ma_aligned": false,
             "strategy_id": "dongpa_modified"
           },
-          "status": "ACCEPTED",
+          "status": "FILLED",
           "broker_order_id": "2817960",
-          "cumulative_quantity": 0,
-          "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_quantity": 137,
+          "cumulative_notional": "5233.4000",
+          "cumulative_fee": "26.1670000",
+          "fee_source": "CONFIGURED_RESERVE"
         }
       },
       "last_atr_entry_session": "2026-11-30",
@@ -3711,7 +3747,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-05T05:56:22.638298+09:00",
+    "mixed_updated_at": "2026-12-05T06:01:19.435497+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
