@@ -924,7 +924,7 @@
   "KMW2": {
     "available_cash": 48606.72635,
     "processed_seed_dates": [],
-    "as_of_date": "2026-12-04",
+    "as_of_date": "2026-12-07",
     "compound_seed": 83546.45925811768,
     "compound_reference_seed": 83130.65925811768,
     "compound_profit_rate": 0.7,
@@ -3899,9 +3899,11 @@
         "owner_boot_id": "1b262e94e47c0235f960f2d743427bcb073bed62f0f8f0f0",
         "session_date": "2026-12-07",
         "breakout_pct": "1.5",
-        "status": "ARMED",
+        "status": "EXPIRED",
         "armed_at": "2026-12-06T20:34:39.493004+09:00",
-        "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99"
+        "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
+        "ended_at": "2026-12-08T06:00:08.359330+09:00",
+        "reason": "TARGET_SESSION_ENDED"
       },
       "monthly_preparation": {
         "session_date": "2026-12-02",
@@ -3910,7 +3912,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-08T05:56:43.059956+09:00",
+    "mixed_updated_at": "2026-12-08T06:00:11.453450+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
