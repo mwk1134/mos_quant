@@ -5020,7 +5020,7 @@
     "pending_buy": {
       "round": 8,
       "quantity": 4,
-      "target_price": 34.55,
+      "target_price": 34.56,
       "order_date": "2026-12-08",
       "basis_date": "2026-12-07",
       "mode": "AG",
