@@ -1,8 +1,15 @@
 """Read-only KMW-style recommendation cards for the live KMW2 account."""
 
+from datetime import datetime
 from decimal import Decimal, InvalidOperation
 
+import pandas as pd
 import streamlit as st
+
+
+MODE_STYLES = {"SF": ("안전모드", "#28a745"), "AG": ("공세모드", "#ff8c00")}
+_MOC_TODAY = "오늘 종가 MOC 예정"
+_MOC_PAST = "MOC 기한 경과"
 
 
 def _label(strategy, row):
@@ -28,15 +35,62 @@ def moc_sell_date(order, *, order_date, r2_lot=None):
         return None
     if order.get("expiry_date"):
         return order["expiry_date"]
-    shares = r2_lot.get("shares") if r2_lot else None
-    if type(shares) is int and shares > 0:
-        from atr70_r2_adapter import r2_expiry_date
+    return r2_lot_moc_date(r2_lot) if r2_lot else None
 
-        try:
-            return r2_expiry_date(r2_lot["entry_date"], r2_lot["frozen_rules"]["max_holding_days"])
-        except (KeyError, TypeError, ValueError):
-            return None
+
+def holding_moc_date(entry_date, max_holding_days):
+    """Use the same trading-session counter as the R2 order planner."""
+    from atr70_r2_adapter import r2_expiry_date
+
+    try:
+        return r2_expiry_date(entry_date, max_holding_days)
+    except (TypeError, ValueError):
+        return None
+
+
+def r2_lot_moc_date(lot):
+    rules = lot.get("frozen_rules")
+    shares = lot.get("shares")
+    if type(shares) is int and shares > 0 and isinstance(rules, dict):
+        return holding_moc_date(lot.get("entry_date"), rules.get("max_holding_days"))
     return None
+
+
+def sell_display_dates(now=None):
+    """Return the US calendar date and the next session whose close is pending."""
+    from kmw_order_plan import ET, completed_trading_date, next_trading_date
+
+    market_now = datetime.now(ET) if now is None else now.astimezone(ET)
+    order_session = next_trading_date(completed_trading_date(market_now))
+    return market_now.date().isoformat(), order_session.isoformat()
+
+
+def moc_management(expiry_date, *, market_date, order_session):
+    if not expiry_date:
+        return "MOC 일정 확인 필요"
+    if expiry_date < order_session:
+        return _MOC_PAST
+    if market_date == expiry_date:
+        return _MOC_TODAY
+    return f"MOC 예정 {expiry_date}"
+
+
+def holding_mode(mode):
+    return MODE_STYLES.get(mode, ("–", ""))[0]
+
+
+def style_holdings(rows):
+    """Keep the existing scrollable table and apply text color to relevant cells."""
+    mode_colors = {label: color for label, color in MODE_STYLES.values()}
+    moc_colors = {_MOC_TODAY: "#DC3545", _MOC_PAST: "#DC3545"}
+    columns = ["전략", "모드", "매도 관리", "진입일", "수량", "체결가"]
+    table = pd.DataFrame(rows, columns=columns)
+    return (table.style.apply(lambda col: col.map(mode_colors).fillna("").map(_text_style), subset=["모드"])
+            .apply(lambda col: col.map(moc_colors).fillna("").map(_text_style), subset=["매도 관리"]))
+
+
+def _text_style(color):
+    return f"color: {color}; font-weight: bold" if color else ""
 
 
 def _show_order(strategy, table, row, *, existing=False, review_pending=False):
@@ -75,8 +129,10 @@ def _show_order(strategy, table, row, *, existing=False, review_pending=False):
         st.info(f"📦 {side}주식수: {quantity_text}")
 
         mode = row.get("모드")
-        if mode in {"SF", "AG"}:
-            st.caption(f"모드: {mode} ({'안전모드' if mode == 'SF' else '공세모드'})")
+        if mode in MODE_STYLES:
+            mode_name, mode_color = MODE_STYLES[mode]
+            st.caption(f'<span style="color: {mode_color}; font-weight: bold">모드: {mode} ({mode_name})</span>',
+                       unsafe_allow_html=True)
         if side == "매도":
             if row.get("매수일"):
                 st.caption(f"매수체결일: {row['매수일']}")

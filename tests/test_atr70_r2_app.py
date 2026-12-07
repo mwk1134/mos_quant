@@ -225,7 +225,8 @@ def test_waiting_or_active_mixed_snapshot_never_simulates_fills(active):
 
 def test_sleeve_display_keeps_strategy_ownership_and_actual_quantities():
     scope = functions("_atr70_r2_sleeve_rows")
-    summary, lots = scope["_atr70_r2_sleeve_rows"](mixed_state())
+    dates = {"market_date": "2026-11-01", "order_session": "2026-11-02"}
+    summary, lots = scope["_atr70_r2_sleeve_rows"](mixed_state(), **dates)
     assert [row["SOXL 보유"] for row in summary] == [0, 10]
     assert [row["장부 현금"] for row in summary] == ["$5,000.00", "$4,000.00"]
     assert lots[0]["전략"] == "정배열 R2" and lots[0]["수량"] == 10
@@ -233,7 +234,7 @@ def test_sleeve_display_keeps_strategy_ownership_and_actual_quantities():
         bad = mixed_state()
         bad["atr"]["cash"] = cash
         with pytest.raises(ValueError):
-            scope["_atr70_r2_sleeve_rows"](bad)
+            scope["_atr70_r2_sleeve_rows"](bad, **dates)
 
 
 def component_script(active="KMW2", running=False, fee_rate="0.005", *, enabled=None,
@@ -813,6 +814,7 @@ def test_streamlit_hybrid_keeps_carried_sell_rules_and_cash_separate_while_respe
 
     with patch("requests.Session.request", side_effect=AssertionError("No real account access")), \
             patch("requests.get", side_effect=AssertionError("No market network")), \
+            patch("kmw2_order_ui.sell_display_dates", return_value=("2026-11-09", "2026-11-09")), \
             patch("kmw_order_plan.build_kmw_plan", side_effect=build):
         app = AppTest.from_string(component_script(running=True, enabled=enabled, hybrid=True)).run(timeout=20)
         assert not app.exception
@@ -842,8 +844,20 @@ def test_streamlit_hybrid_keeps_carried_sell_rules_and_cash_separate_while_respe
     summary = next(item.value for item in app.dataframe if "장부 현금" in item.value.columns)
     cash = dict(zip(summary["전략"], summary["장부 현금"]))
     assert cash == {"기본 동파": "$8,750.00", "ATR Wilder70": "$0.00", "정배열 R2": "$250.00"}
-    holdings = next(item.value for item in app.dataframe if "매도 관리" in item.value.columns)
-    assert dict(zip(holdings["전략"], holdings["수량"])) == {"정배열 R2": 10, "기본 동파": 3}
+    holdings_table = next(item for item in app.dataframe if "매도 관리" in item.value.columns)
+    holdings = holdings_table.value.set_index("전략")
+    assert holdings["수량"].to_dict() == {"정배열 R2": 10, "기본 동파": 3}
+    assert holdings["모드"].to_dict() == {"정배열 R2": "안전모드", "기본 동파": "공세모드"}
+    assert holdings.loc["정배열 R2", "매도 관리"] == "MOC 예정 2026-12-21"
+    assert holdings.loc["기본 동파", "매도 관리"] == "오늘 종가 MOC 예정"
+    proto = holdings_table.proto
+    if hasattr(proto, "arrow_data"):
+        proto = proto.arrow_data
+    styles = proto.styler.styles
+    assert "row0_col1 { color: #28a745;" in styles
+    assert "row1_col1 { color: #ff8c00;" in styles
+    assert "row1_col2 { color: #DC3545;" in styles
+    assert "row0_col2" not in styles
     assert before["KMW2"]["atr70_r2"]["orders"]["reserved-buy"]["quantity"] == 2
 
 

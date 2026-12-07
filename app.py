@@ -2666,8 +2666,10 @@ def show_dashboard():
 
 
 
-def _atr70_r2_sleeve_rows(state: dict) -> tuple:
+def _atr70_r2_sleeve_rows(state: dict, *, market_date, order_session) -> tuple:
     """Build display rows from confirmed sleeves without valuing simulated fills."""
+    from kmw2_order_ui import holding_mode, moc_management, r2_lot_moc_date
+
     if not isinstance(state, dict) or state.get("phase") not in {"ACTIVE", "WAITING_FLAT", "DRAINING", "CLOSED", "PAUSED"}:
         raise ValueError("혼합 전략 상태를 확인할 수 없습니다.")
     summary, holdings = [], []
@@ -2697,9 +2699,21 @@ def _atr70_r2_sleeve_rows(state: dict) -> tuple:
             if not price.is_finite() or price < 0:
                 raise ValueError("전략별 체결가를 확인할 수 없습니다.")
             if quantity:
-                holdings.append({"전략": label, "진입일": str(lot.get("entry_date", lot.get("buy_date", "-"))),
-                                 "수량": quantity, "체결가": f"${price:,.2f}",
-                                 "매도 관리": "다음 미국 거래일 시가 청산" if strategy == "atr" else "진입 당시 R2 매도 조건 유지"})
+                rules = lot.get("frozen_rules")
+                mode = rules.get("mode") if isinstance(rules, dict) else None
+                if strategy == "r2":
+                    sale_status = moc_management(r2_lot_moc_date(lot), market_date=market_date, order_session=order_session)
+                else:
+                    exit_session = lot.get("exit_session")
+                    if not isinstance(exit_session, str) or not exit_session:
+                        sale_status = "시가 매도 일정 확인"
+                    elif exit_session < order_session:
+                        sale_status = "시가 매도 결과 확인"
+                    else:
+                        sale_status = f"시가 매도 {exit_session}"
+                holdings.append({"전략": label, "모드": holding_mode(mode),
+                                 "진입일": str(lot.get("entry_date", lot.get("buy_date", "-"))),
+                                 "수량": quantity, "체결가": f"${price:,.2f}", "매도 관리": sale_status})
         summary.append({"전략": label, "목표 비중": "50%", "장부 현금": f"${cash:,.2f}", "SOXL 보유": shares})
     return summary, holdings
 
@@ -2825,7 +2839,11 @@ def _atr70_r2_order_tables(plan, state, *, enabled, waiting, signal_available) -
             matches = [lot for lot in lots if isinstance(lot, dict) and lot_id and lot.get("lot_id") == lot_id] if isinstance(lots, list) else []
             lot = matches[0] if len(matches) == 1 else {}
             entry_price = ""
+            mode = rules.get("mode")
             if side == "SELL" and lot:
+                lot_rules = lot.get("frozen_rules")
+                if isinstance(lot_rules, dict):
+                    mode = lot_rules.get("mode", mode)
                 try:
                     entry_value = Decimal(str(lot.get("entry_price")))
                     if entry_value.is_finite() and entry_value > 0:
@@ -2837,7 +2855,7 @@ def _atr70_r2_order_tables(plan, state, *, enabled, waiting, signal_available) -
                          "조건": condition, "상태": status, "기존주문": existing,
                          "가격설명": market_price_note,
                          "회차": round_number if type(round_number) is int and round_number > 0 else None,
-                         "종목": order.get("ticker", "SOXL"), "모드": rules.get("mode"),
+                         "종목": order.get("ticker", "SOXL"), "모드": mode,
                          "주문일": display_session,
                          "주문번호": order.get("broker_order_id"),
                          "매수일": lot.get("entry_date") if side == "SELL" else None,
@@ -2892,6 +2910,8 @@ def show_atr70_r2_order_tables(plan, state, *, enabled, waiting=False, signal_av
 
 def show_atr70_r2_recommendation(snapshot: dict, ma_alignment_placeholder=None):
     """Display the live mixed ledger instead of rebuilding a legacy simulation."""
+    from kmw2_order_ui import holding_moc_date, holding_mode, moc_management, sell_display_dates, style_holdings
+
     enabled = bool((st.session_state.get("kmw2_preset") or {}).get(ATR70_R2_SWITCH_KEY, False))
     state = snapshot.get(ATR70_R2_STATE_KEY)
     transition = snapshot.get("strategyTransition")
@@ -2932,26 +2952,36 @@ def show_atr70_r2_recommendation(snapshot: dict, ma_alignment_placeholder=None):
                 st.dataframe(pd.DataFrame(sells), use_container_width=True, hide_index=True)
         show_atr70_r2_order_tables(plan, state, enabled=enabled, waiting=True, signal_available=signal_available)
         return
+    market_date, order_session = sell_display_dates()
     try:
-        summary, holdings = _atr70_r2_sleeve_rows(state)
+        summary, holdings = _atr70_r2_sleeve_rows(state, market_date=market_date, order_session=order_session)
     except (ValueError, TypeError, InvalidOperation):
         st.error("혼합 전략 장부를 확인하지 못했습니다. 자동매매 관리 화면에서 상태를 확인해 주세요.")
         show_atr70_r2_order_tables(None, state, enabled=enabled, signal_available=False)
         return
+    try:
+        preview = _atr70_r2_readonly_plan(snapshot)
+        signal_available = True
+    except Exception:
+        preview, signal_available = None, False
     if hybrid:
         st.info("기존 반반매매 보유분은 원래 매도 규칙을 유지합니다. 동파는 별도로 배정된 현금으로 운용하며 기존 보유분의 순매도대금은 확인 후 동파 자금에 더합니다.")
         if enabled:
             st.warning("반반매매 재전환 대기 · 동파 신규 매수 중단 · 기존 동파와 반반매매 보유분의 매도 관리는 유지합니다.")
         st.metric("💵 기본 동파 장부 현금", f"${float(snapshot.get('available_cash', 0)):,.2f}")
         legacy_quantity = 0
+        expiry_by_key = {row.get("position_key"): row.get("expiry_date")
+                         for row in (preview or {}).get("snapshot_positions", []) if isinstance(row, dict)}
         for key, lot in snapshot.items():
             if re.fullmatch(r"[1-9][0-9]*_\d{4}-\d{2}-\d{2}", key) and isinstance(lot, dict):
                 quantity = int(lot.get("shares", 0))
                 legacy_quantity += quantity
                 if quantity:
-                    holdings.append({"전략": "기본 동파", "진입일": key.split("_", 1)[1],
+                    entry_date = key.split("_", 1)[1]
+                    expiry = expiry_by_key.get(key) or holding_moc_date(entry_date, lot.get("max_hold_days"))
+                    holdings.append({"전략": "기본 동파", "모드": holding_mode(lot.get("mode")), "진입일": entry_date,
                                      "수량": quantity, "체결가": f"${float(lot['buy_price']):,.2f}",
-                                     "매도 관리": "진입 당시 기본 동파 매도 조건 유지"})
+                                     "매도 관리": moc_management(expiry, market_date=market_date, order_session=order_session)})
         for row in summary:
             row["목표 비중"] = "기존 보유 관리"
         summary.insert(0, {"전략": "기본 동파", "목표 비중": "전환된 현금", "장부 현금": f"${float(snapshot.get('available_cash', 0)):,.2f}", "SOXL 보유": legacy_quantity})
@@ -2959,11 +2989,6 @@ def show_atr70_r2_recommendation(snapshot: dict, ma_alignment_placeholder=None):
         st.success("혼합 전략 설정 켜짐 · 각 전략의 현금과 보유수량을 따로 관리합니다. 자동매매 실행 상태는 관리 화면에서 확인합니다.")
     else:
         st.warning("기본 동파매매 전환 확인 중 · 반반매매 신규 매수 중단 · 기존 보유분 청산 관리 유지. 예약금을 뺀 현금부터 동파에 배정합니다.")
-    try:
-        preview = _atr70_r2_readonly_plan(snapshot)
-        signal_available = True
-    except Exception:
-        preview, signal_available = None, False
     show_atr70_r2_order_tables(preview, state, enabled=enabled, signal_available=signal_available, snapshot=snapshot)
     st.subheader("💼 포트폴리오 현황")
     if summary:
@@ -2971,7 +2996,9 @@ def show_atr70_r2_recommendation(snapshot: dict, ma_alignment_placeholder=None):
         st.dataframe(pd.DataFrame(summary), use_container_width=True, hide_index=True)
     if holdings:
         st.write("**확인된 보유분**")
-        st.dataframe(pd.DataFrame(holdings), use_container_width=True, hide_index=True)
+        st.dataframe(style_holdings(holdings), use_container_width=True, hide_index=True,
+                     column_config={"매도 관리": st.column_config.TextColumn(
+                         help="미국 거래일 기준. 보유분이 남아 있을 경우의 청산 일정입니다.")})
     else:
         st.info("저장된 혼합 전략 보유분이 없습니다.")
     reserve_rate = state.get("fee_rate")

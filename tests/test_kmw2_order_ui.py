@@ -1,12 +1,13 @@
 """Live KMW2 recommendations share KMW's layout without inventing executions."""
 from copy import deepcopy
+from datetime import datetime
 from unittest.mock import patch
 
 import pytest
 
 from streamlit.testing.v1 import AppTest
 
-from kmw2_order_ui import dongpa_order_table
+from kmw2_order_ui import dongpa_order_table, moc_management, sell_display_dates
 
 
 SCRIPT = """
@@ -191,3 +192,13 @@ def test_sell_cards_show_dongpa_expiry_and_saved_moc_session():
     assert "MOC 예정일 (미국): 2027-01-05" in sell_text
     assert "미청산 시 종가 시장가" in sell_text
     assert "MOC 주문일 (미국): 2026-11-16" in sell_text
+
+
+@pytest.mark.parametrize("instant,expected", [
+    ("2026-11-26T17:00:00-05:00", "MOC 예정 2026-11-27"),
+    ("2026-11-27T12:59:00-05:00", "오늘 종가 MOC 예정"),
+    ("2026-11-27T13:00:00-05:00", "MOC 기한 경과"),
+])
+def test_moc_status_uses_us_session_including_early_close(instant, expected):
+    market_date, order_session = sell_display_dates(datetime.fromisoformat(instant))
+    assert moc_management("2026-11-27", market_date=market_date, order_session=order_session) == expected
