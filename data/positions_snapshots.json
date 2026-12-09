@@ -959,6 +959,18 @@
       "shares": 1,
       "buy_price": 32.65,
       "amount": 32.65
+    },
+    "pending_buy": {
+      "round": 8,
+      "quantity": 26,
+      "target_price": 33.83,
+      "order_date": "2026-12-09",
+      "basis_date": "2026-12-08",
+      "mode": "AG",
+      "buy_threshold": 3.6,
+      "sell_threshold": 3.5,
+      "max_hold_days": 7,
+      "strategy_name": "기본"
     }
   },
   "KMW2": {
