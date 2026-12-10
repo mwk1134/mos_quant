@@ -4786,148 +4786,13 @@
       "unallocated_cost_cash": "292.7528500",
       "fee_source": "configured_reserve",
       "atr_breakout_test": {
-        "id": "1a957c7a6887a5584e04ca569fb199b79ec66de1390ba5a4",
+        "id": "fbab27ba9c72ceda61e9fe286bb49e1db73a203deb469660",
         "owner_boot_id": "3b1e2aea5a87a9437bf65976e62b694ef173db602cb452ee",
-        "session_date": "2026-12-10",
+        "session_date": "2026-12-11",
         "breakout_pct": "1.5",
-        "status": "FILLED",
-        "armed_at": "2026-12-10T19:27:51.965638+09:00",
-        "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
-        "order_type": "MARKET",
-        "target_slippage_pct": "0.10",
-        "order_intent_id": "fee64b98f1e4418135d68cc7a882fe4c8aca62db0625a3979afc509263a97917",
-        "filled_qty": 1,
-        "regular_open": "34.4200",
-        "trigger_price": "34.9363000",
-        "signal_price": "34.9450",
-        "quote_at": "2026-12-10T23:30:26+09:00",
-        "received_at": "2026-12-10T23:30:28.211327+09:00",
-        "detected_at": "2026-12-10T23:30:28.211327+09:00",
-        "decision_at": "2026-12-10T23:30:38.327507+09:00",
-        "signal_order_book": {
-          "source": "MERITZ_REGULAR_TRADE",
-          "quote_at": "2026-12-10T23:30:26+09:00",
-          "received_at": "2026-12-10T23:30:28.211327+09:00",
-          "bid": "34.9300",
-          "ask": "34.9600",
-          "status": "AVAILABLE",
-          "bid_size": 200,
-          "ask_size": 101,
-          "spread": "0.0300",
-          "quote_age_ms": 2211.327,
-          "receive_age_ms": 0.0
-        },
-        "submission_price_check": {
-          "stage": "BEFORE_SUBMISSION",
-          "checked_at": "2026-12-10T23:30:42.873985+09:00",
-          "quote_at": "2026-12-10T23:30:41+09:00",
-          "received_at": "2026-12-10T23:30:42.818148+09:00",
-          "last_price": "35.1750",
-          "trigger_price": "34.9363000",
-          "reserve_price": "38.439500",
-          "regular_open": "34.4200",
-          "expected_regular_open": "34.4200",
-          "reason": "PASS",
-          "order_book": {
-            "source": "MERITZ_REGULAR_TRADE",
-            "quote_at": "2026-12-10T23:30:41+09:00",
-            "received_at": "2026-12-10T23:30:42.818148+09:00",
-            "bid": "35.1600",
-            "ask": "35.1900",
-            "status": "AVAILABLE",
-            "bid_size": 100,
-            "ask_size": 100,
-            "spread": "0.0300",
-            "quote_age_ms": 1873.985,
-            "receive_age_ms": 55.837
-          }
-        },
-        "submitted_at": "2026-12-10T23:30:42.874113+09:00",
-        "order_no": "2164699",
-        "accepted_at": "2026-12-10T23:30:43.213403+09:00",
-        "execution_trace": {
-          "spans": [
-            {
-              "stage": "broker_reconciliation",
-              "started_at": "2026-12-10T23:30:24.954609+09:00",
-              "duration_ms": 13324.952
-            },
-            {
-              "stage": "broker_request_gate",
-              "started_at": "2026-12-10T23:30:38.329733+09:00",
-              "duration_ms": 2330.151
-            },
-            {
-              "stage": "broker_query_http",
-              "started_at": "2026-12-10T23:30:40.659893+09:00",
-              "duration_ms": 99.891
-            },
-            {
-              "stage": "order_preflight",
-              "started_at": "2026-12-10T23:30:38.329638+09:00",
-              "duration_ms": 2430.295
-            },
-            {
-              "stage": "remote_save_sending",
-              "started_at": "2026-12-10T23:30:40.767183+09:00",
-              "duration_ms": 2105.813
-            },
-            {
-              "stage": "local_ledger_claim_and_sending",
-              "started_at": "2026-12-10T23:30:42.872995+09:00",
-              "duration_ms": 0.693
-            },
-            {
-              "stage": "broker_request_gate",
-              "started_at": "2026-12-10T23:30:42.874139+09:00",
-              "duration_ms": 266.834
-            },
-            {
-              "stage": "broker_order_http",
-              "started_at": "2026-12-10T23:30:43.141355+09:00",
-              "duration_ms": 69.473
-            },
-            {
-              "stage": "broker_gate_save_overlap",
-              "started_at": "2026-12-10T23:30:40.767187+09:00",
-              "duration_ms": 2105.785
-            },
-            {
-              "stage": "broker_submit_total",
-              "started_at": "2026-12-10T23:30:42.874119+09:00",
-              "duration_ms": 336.786
-            }
-          ]
-        },
-        "dispatch_price_check": {
-          "stage": "HTTP_DISPATCH",
-          "checked_at": "2026-12-10T23:30:43.140985+09:00",
-          "quote_at": "2026-12-10T23:30:41+09:00",
-          "received_at": "2026-12-10T23:30:43.020852+09:00",
-          "last_price": "35.1600",
-          "trigger_price": "34.9363000",
-          "reserve_price": "38.439500",
-          "regular_open": "34.4200",
-          "expected_regular_open": "34.4200",
-          "reason": "PASS",
-          "order_book": {
-            "source": "MERITZ_REGULAR_TRADE",
-            "quote_at": "2026-12-10T23:30:41+09:00",
-            "received_at": "2026-12-10T23:30:43.020852+09:00",
-            "bid": "35.1500",
-            "ask": "35.1800",
-            "status": "AVAILABLE",
-            "bid_size": 100,
-            "ask_size": 100,
-            "spread": "0.0300",
-            "quote_age_ms": 2140.985,
-            "receive_age_ms": 120.133
-          }
-        },
-        "filled_price": "35.1600",
-        "filled_at": "2026-12-10T23:31:06.173818+09:00",
-        "filled_at_source": "BROKER_POLL",
-        "broker_fill_time_reported": "2026-12-10 23:30:43"
+        "status": "ARMED",
+        "armed_at": "2026-12-11T06:30:57.978413+09:00",
+        "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99"
       },
       "monthly_preparation": {
         "session_date": "2026-12-02",
@@ -4936,7 +4801,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-11T06:28:24.341663+09:00",
+    "mixed_updated_at": "2026-12-11T06:30:57.978413+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
