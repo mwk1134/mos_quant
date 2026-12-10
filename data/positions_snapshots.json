@@ -4786,17 +4786,15 @@
       "unallocated_cost_cash": "292.7528500",
       "fee_source": "configured_reserve",
       "atr_breakout_test": {
-        "id": "06dd5cdfd0e4b7689dde6c2228103704a80dad442b1382be",
-        "owner_boot_id": "ef4e7893d5562f2847942ca40591a74fae71b17cd2350632",
+        "id": "3add649c5bd4f7c627340bf02c023155916c0b9274cf0153",
+        "owner_boot_id": "c05d46ae7de702d160171b9393d42f42f017260fab2e65da",
         "session_date": "2026-12-11",
         "breakout_pct": "1.5",
-        "status": "DISARMED",
-        "armed_at": "2026-12-11T08:30:53.203727+09:00",
+        "status": "ARMED",
+        "armed_at": "2026-12-11T08:38:20.368969+09:00",
         "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
         "order_type": "MARKET",
-        "target_slippage_pct": "0.10",
-        "ended_at": "2026-12-11T08:37:23.231037+09:00",
-        "reason": "OWNER_BOOT_CHANGED"
+        "target_slippage_pct": "0.10"
       },
       "monthly_preparation": {
         "session_date": "2026-12-02",
@@ -4805,7 +4803,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-11T08:37:40.894892+09:00",
+    "mixed_updated_at": "2026-12-11T08:38:20.368969+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
