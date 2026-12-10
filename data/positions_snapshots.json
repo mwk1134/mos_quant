@@ -966,7 +966,7 @@
     }
   },
   "KMW2": {
-    "available_cash": 49081.98225,
+    "available_cash": 49046.64645,
     "processed_seed_dates": [],
     "as_of_date": "2026-12-09",
     "compound_seed": 83546.45925811768,
@@ -1244,7 +1244,7 @@
       "initial_cash": "74006",
       "unallocated_cash": "0",
       "atr": {
-        "cash": "36552.63120864257742",
+        "cash": "36517.29540864257742",
         "lots": [
           {
             "lot_id": "ATR:2026-11-30",
@@ -1290,6 +1290,29 @@
             "entry_notional": "32.9900",
             "remaining_cost": "0E-7",
             "exit_session": "2026-12-10",
+            "entry_fee_source": "CONFIGURED_RESERVE"
+          },
+          {
+            "lot_id": "ATR:2026-12-10",
+            "strategy": "ATR",
+            "shares": 1,
+            "entered_shares": 1,
+            "entry_date": "2026-12-10",
+            "entry_price": "35.1600",
+            "entry_fee": "0.1758000",
+            "frozen_rules": {
+              "strategy_id": "atr_breakout_v1",
+              "atr_method": "WILDER",
+              "atr_period": 70,
+              "lookback_days": 252,
+              "max_percentile": "75",
+              "offset_pct": "1.5",
+              "exit_rule": "NEXT_OPEN"
+            },
+            "round": 1,
+            "entry_notional": "35.1600",
+            "remaining_cost": "35.3358000",
+            "exit_session": "2026-12-11",
             "entry_fee_source": "CONFIGURED_RESERVE"
           }
         ]
@@ -4651,14 +4674,15 @@
             "quote_age_ms": 2211.327,
             "receive_age_ms": 0.0
           },
-          "status": "ACCEPTED",
+          "status": "FILLED",
           "broker_order_id": "2164699",
-          "cumulative_quantity": 0,
-          "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_quantity": 1,
+          "cumulative_notional": "35.1600",
+          "cumulative_fee": "0.1758000",
+          "fee_source": "CONFIGURED_RESERVE"
         }
       },
-      "last_atr_entry_session": "2026-12-09",
+      "last_atr_entry_session": "2026-12-10",
       "rebalance_months": [
         "2026-11",
         "2026-12"
@@ -4684,13 +4708,13 @@
         "owner_boot_id": "3b1e2aea5a87a9437bf65976e62b694ef173db602cb452ee",
         "session_date": "2026-12-10",
         "breakout_pct": "1.5",
-        "status": "ACCEPTED",
+        "status": "FILLED",
         "armed_at": "2026-12-10T19:27:51.965638+09:00",
         "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
         "order_type": "MARKET",
         "target_slippage_pct": "0.10",
         "order_intent_id": "fee64b98f1e4418135d68cc7a882fe4c8aca62db0625a3979afc509263a97917",
-        "filled_qty": 0,
+        "filled_qty": 1,
         "regular_open": "34.4200",
         "trigger_price": "34.9363000",
         "signal_price": "34.9450",
@@ -4817,7 +4841,11 @@
             "quote_age_ms": 2140.985,
             "receive_age_ms": 120.133
           }
-        }
+        },
+        "filled_price": "35.1600",
+        "filled_at": "2026-12-10T23:31:06.173818+09:00",
+        "filled_at_source": "BROKER_POLL",
+        "broker_fill_time_reported": "2026-12-10 23:30:43"
       },
       "monthly_preparation": {
         "session_date": "2026-12-02",
@@ -4826,7 +4854,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-10T23:30:43.213428+09:00",
+    "mixed_updated_at": "2026-12-10T23:31:27.694795+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
