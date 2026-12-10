@@ -446,14 +446,14 @@
       "max_hold_days": 35,
       "strategy_name": "기본"
     },
-    "available_cash": 194.90958770752,
+    "available_cash": 42.10958770752,
     "processed_seed_dates": [
       "2025-12-22",
       "2026-01-15",
       "2026-10-04"
     ],
-    "as_of_date": "2026-12-09",
-    "compound_seed": 44850.44449786376,
+    "as_of_date": "2026-12-10",
+    "compound_seed": 44883.14849786376,
     "compound_reference_seed": 44850.44449786376,
     "compound_profit_rate": 0.7,
     "compound_loss_rate": 0.2,
@@ -914,22 +914,21 @@
           "notional": "36.0500",
           "fees": "0",
           "position_key": "7_2026-12-08"
+        },
+        "2026-12-10:1943284": {
+          "trade_date": "2026-12-10",
+          "side": "BUY",
+          "quantity": 5,
+          "notional": "152.8000",
+          "fees": "0",
+          "position_key": "6_2026-12-10",
+          "recommended_quantity": 5
         }
       }
     },
-    "compound_trading_days": 42,
+    "compound_trading_days": 43,
     "cash_snapshot_date": "2026-10-28",
     "compound_settlements": [
-      {
-        "trade_date": "2026-12-03",
-        "settlement_date": "2026-12-10",
-        "pnl": 30.16
-      },
-      {
-        "trade_date": "2026-12-03",
-        "settlement_date": "2026-12-10",
-        "pnl": 16.56
-      },
       {
         "trade_date": "2026-12-09",
         "settlement_date": "2026-12-16",
@@ -952,12 +951,23 @@
       "buy_price": 38.2,
       "amount": 611.2
     },
-    "pending_buy": {
+    "6_2026-12-10": {
+      "mode": "AG",
+      "buy_threshold": 3.6,
+      "sell_threshold": 3.5,
+      "max_hold_days": 7,
+      "strategy_name": "기본",
       "round": 6,
-      "quantity": 5,
-      "target_price": 37.35,
-      "order_date": "2026-12-10",
-      "basis_date": "2026-12-09",
+      "shares": 5,
+      "buy_price": 30.56,
+      "amount": 152.8
+    },
+    "pending_buy": {
+      "round": 7,
+      "quantity": 1,
+      "target_price": 31.73,
+      "order_date": "2026-12-11",
+      "basis_date": "2026-12-10",
       "mode": "AG",
       "buy_threshold": 3.6,
       "sell_threshold": 3.5,
