@@ -978,9 +978,9 @@
     }
   },
   "KMW2": {
-    "available_cash": 43056.85305,
+    "available_cash": 49601.3163,
     "processed_seed_dates": [],
-    "as_of_date": "2026-12-10",
+    "as_of_date": "2026-12-11",
     "compound_seed": 83546.45925811768,
     "compound_reference_seed": 83130.65925811768,
     "compound_profit_rate": 0.7,
@@ -1353,7 +1353,7 @@
         ]
       },
       "r2": {
-        "cash": "6540.35504135742258",
+        "cash": "13084.81829135742258",
         "lots": [
           {
             "lot_id": "R2:2026-11-12",
@@ -1770,7 +1770,7 @@
           {
             "lot_id": "R2:2026-12-10",
             "strategy": "R2",
-            "shares": 195,
+            "shares": 0,
             "entered_shares": 195,
             "entry_date": "2026-12-10",
             "entry_price": "30.5600",
@@ -1799,7 +1799,7 @@
             },
             "round": 7,
             "entry_notional": "5959.2000",
-            "remaining_cost": "5988.9960000",
+            "remaining_cost": "0E-7",
             "entry_fee_source": "CONFIGURED_RESERVE"
           }
         ],
@@ -1861,6 +1861,33 @@
               "strategy_id": "dongpa_modified"
             },
             "sale_intent_id": "056b4508ec85761238af96f2f40a614f7adbf1ed6316ff5f6175fb56215149d9"
+          },
+          {
+            "settlement_date": "2026-12-18",
+            "profit_loss": "555.4672500",
+            "frozen_rules": {
+              "buy_multiplier": "1.036",
+              "sell_multiplier": "1.035",
+              "max_holding_days": 7,
+              "round_weights": [
+                "0.062",
+                "0.134",
+                "0.118",
+                "0.148",
+                "0.15",
+                "0.182",
+                "0.186",
+                "0.02"
+              ],
+              "profit_reflection_rate": "0.72",
+              "loss_reflection_rate": "0.213",
+              "reference_seed_renewal_days": 10,
+              "settlement_delay_days": 7,
+              "mode": "AG",
+              "ma_aligned": false,
+              "strategy_id": "dongpa_modified"
+            },
+            "sale_intent_id": "745f67a8fe5b84e31e391a732e133185f697dc469c94937da45ef9188e84939f"
           }
         ],
         "mode": "SF"
@@ -4935,11 +4962,13 @@
           "position_key": "R2:2026-12-10",
           "round": 7,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "FILLED",
           "broker_order_id": "2620909",
-          "cumulative_quantity": 0,
-          "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_quantity": 195,
+          "cumulative_notional": "6577.3500",
+          "cumulative_fee": "32.8867500",
+          "realized_profit_loss": "555.4672500",
+          "fee_source": "CONFIGURED_RESERVE"
         },
         "3e442408d773576cb9f47946d619f622e06a85fa105e1d45558aaa7ff5296062": {
           "intent_id": "3e442408d773576cb9f47946d619f622e06a85fa105e1d45558aaa7ff5296062",
@@ -5242,7 +5271,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-12T05:59:09.660440+09:00",
+    "mixed_updated_at": "2026-12-12T06:01:56.759025+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
