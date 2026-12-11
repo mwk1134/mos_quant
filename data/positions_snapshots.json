@@ -4956,6 +4956,92 @@
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
           "cumulative_fee": "0"
+        },
+        "96fce6b0826eb0f6f128c26cfd88d24f0af550b839fd7f3057b5a56a74281bd3": {
+          "intent_id": "96fce6b0826eb0f6f128c26cfd88d24f0af550b839fd7f3057b5a56a74281bd3",
+          "strategy": "ATR",
+          "ticker": "SOXL",
+          "side": "BUY",
+          "quantity": 1,
+          "price": "35.156000",
+          "order_type": "MARKET",
+          "session_date": "2026-12-11",
+          "lot_id": "ATR:2026-12-11",
+          "position_key": "ATR:2026-12-11",
+          "round": 1,
+          "event": "ATR_BREAKOUT_TEST",
+          "frozen_rules": {
+            "strategy_id": "atr_breakout_v1",
+            "atr_method": "WILDER",
+            "atr_period": 70,
+            "lookback_days": 252,
+            "max_percentile": "75",
+            "offset_pct": "1.5",
+            "exit_rule": "NEXT_OPEN"
+          },
+          "exit_session": "2026-12-14",
+          "regular_open": "31.4860",
+          "signal_price": "31.9600",
+          "trigger_price": "31.9582900",
+          "test_id": "3add649c5bd4f7c627340bf02c023155916c0b9274cf0153",
+          "test_breakout_pct": "1.5",
+          "target_slippage_pct": "0.10",
+          "breakout_touch": {
+            "permission": {
+              "id": "3add649c5bd4f7c627340bf02c023155916c0b9274cf0153",
+              "owner_boot_id": "c05d46ae7de702d160171b9393d42f42f017260fab2e65da",
+              "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
+              "session_date": "2026-12-11",
+              "armed_at": "2026-12-11T08:38:20.368969+09:00",
+              "breakout_pct": "1.5"
+            },
+            "quote": {
+              "symbol": "SOXL",
+              "session_date": "2026-12-11",
+              "last_price": "31.9600",
+              "regular_open": "31.4860",
+              "timestamp": "2026-12-11T23:50:01+09:00",
+              "received_at": "2026-12-11T23:50:00.012817+09:00",
+              "source": "meritz_websocket",
+              "realtime": true,
+              "regular_high": "32.0700",
+              "regular_low": "30.6000",
+              "order_book": {
+                "source": "MERITZ_REGULAR_TRADE",
+                "quote_at": "2026-12-11T23:50:01+09:00",
+                "received_at": "2026-12-11T23:50:00.012817+09:00",
+                "bid": "31.9500",
+                "ask": "31.9600",
+                "status": "AVAILABLE",
+                "bid_size": 547,
+                "ask_size": 451,
+                "spread": "0.0100"
+              }
+            },
+            "verification_started_at": "2026-12-11T23:49:44.918335+09:00"
+          },
+          "decision_at": "2026-12-11T23:50:05.999723+09:00",
+          "quote_at": "2026-12-11T23:50:01+09:00",
+          "received_at": "2026-12-11T23:50:00.012817+09:00",
+          "detected_at": "2026-12-11T23:50:00.012817+09:00",
+          "signal_order_book": {
+            "source": "MERITZ_REGULAR_TRADE",
+            "quote_at": "2026-12-11T23:50:01+09:00",
+            "received_at": "2026-12-11T23:50:00.012817+09:00",
+            "bid": "31.9500",
+            "ask": "31.9600",
+            "status": "AVAILABLE",
+            "bid_size": 547,
+            "ask_size": 451,
+            "spread": "0.0100",
+            "quote_age_ms": -987.183,
+            "receive_age_ms": 0.0
+          },
+          "status": "SENDING",
+          "broker_order_id": null,
+          "cumulative_quantity": 0,
+          "cumulative_notional": "0",
+          "cumulative_fee": "0"
         }
       },
       "last_atr_entry_session": "2026-12-10",
@@ -4984,11 +5070,33 @@
         "owner_boot_id": "c05d46ae7de702d160171b9393d42f42f017260fab2e65da",
         "session_date": "2026-12-11",
         "breakout_pct": "1.5",
-        "status": "ARMED",
+        "status": "SENDING",
         "armed_at": "2026-12-11T08:38:20.368969+09:00",
         "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
         "order_type": "MARKET",
-        "target_slippage_pct": "0.10"
+        "target_slippage_pct": "0.10",
+        "order_intent_id": "96fce6b0826eb0f6f128c26cfd88d24f0af550b839fd7f3057b5a56a74281bd3",
+        "filled_qty": 0,
+        "regular_open": "31.4860",
+        "trigger_price": "31.9582900",
+        "signal_price": "31.9600",
+        "quote_at": "2026-12-11T23:50:01+09:00",
+        "received_at": "2026-12-11T23:50:00.012817+09:00",
+        "detected_at": "2026-12-11T23:50:00.012817+09:00",
+        "decision_at": "2026-12-11T23:50:05.999723+09:00",
+        "signal_order_book": {
+          "source": "MERITZ_REGULAR_TRADE",
+          "quote_at": "2026-12-11T23:50:01+09:00",
+          "received_at": "2026-12-11T23:50:00.012817+09:00",
+          "bid": "31.9500",
+          "ask": "31.9600",
+          "status": "AVAILABLE",
+          "bid_size": 547,
+          "ask_size": 451,
+          "spread": "0.0100",
+          "quote_age_ms": -987.183,
+          "receive_age_ms": 0.0
+        }
       },
       "monthly_preparation": {
         "session_date": "2026-12-02",
@@ -4997,7 +5105,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-11T23:44:36.988340+09:00",
+    "mixed_updated_at": "2026-12-11T23:50:06.364524+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
