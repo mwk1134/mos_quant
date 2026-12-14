@@ -5139,6 +5139,25 @@
           "cumulative_notional": "31.9800",
           "cumulative_fee": "0.1599000",
           "fee_source": "CONFIGURED_RESERVE"
+        },
+        "f21b76b38d31836990c2ec19c3fe63c5fd69643b1c379f021d7ec26efba45ad7": {
+          "intent_id": "f21b76b38d31836990c2ec19c3fe63c5fd69643b1c379f021d7ec26efba45ad7",
+          "strategy": "ATR",
+          "ticker": "SOXL",
+          "side": "SELL",
+          "quantity": 1,
+          "price": "0",
+          "order_type": "MOO",
+          "session_date": "2026-12-14",
+          "lot_id": "ATR:2026-12-11",
+          "position_key": "ATR:2026-12-11",
+          "round": 1,
+          "event": "ATR_EXIT",
+          "status": "SENDING",
+          "broker_order_id": null,
+          "cumulative_quantity": 0,
+          "cumulative_notional": "0",
+          "cumulative_fee": "0"
         }
       },
       "last_atr_entry_session": "2026-12-11",
@@ -5180,7 +5199,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-14T17:56:05.943845+09:00",
+    "mixed_updated_at": "2026-12-14T18:00:39.020971+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
