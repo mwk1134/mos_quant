@@ -980,7 +980,7 @@
   "KMW2": {
     "available_cash": 49600.3552,
     "processed_seed_dates": [],
-    "as_of_date": "2026-12-11",
+    "as_of_date": "2026-12-14",
     "compound_seed": 83546.45925811768,
     "compound_reference_seed": 83130.65925811768,
     "compound_profit_rate": 0.7,
@@ -5608,7 +5608,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-15T05:59:39.532388+09:00",
+    "mixed_updated_at": "2026-12-15T06:01:05.536009+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
