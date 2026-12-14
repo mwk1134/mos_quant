@@ -978,7 +978,7 @@
     }
   },
   "KMW2": {
-    "available_cash": 49601.3163,
+    "available_cash": 49634.9473,
     "processed_seed_dates": [],
     "as_of_date": "2026-12-11",
     "compound_seed": 83546.45925811768,
@@ -1256,7 +1256,7 @@
       "initial_cash": "74006",
       "unallocated_cash": "0",
       "atr": {
-        "cash": "36516.49800864257742",
+        "cash": "36550.12900864257742",
         "lots": [
           {
             "lot_id": "ATR:2026-11-30",
@@ -1330,7 +1330,7 @@
           {
             "lot_id": "ATR:2026-12-11",
             "strategy": "ATR",
-            "shares": 1,
+            "shares": 0,
             "entered_shares": 1,
             "entry_date": "2026-12-11",
             "entry_price": "31.9800",
@@ -1346,7 +1346,7 @@
             },
             "round": 1,
             "entry_notional": "31.9800",
-            "remaining_cost": "32.1399000",
+            "remaining_cost": "0E-7",
             "exit_session": "2026-12-14",
             "entry_fee_source": "CONFIGURED_RESERVE"
           }
@@ -5153,11 +5153,12 @@
           "position_key": "ATR:2026-12-11",
           "round": 1,
           "event": "ATR_EXIT",
-          "status": "ACCEPTED",
+          "status": "FILLED",
           "broker_order_id": "80892",
-          "cumulative_quantity": 0,
-          "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_quantity": 1,
+          "cumulative_notional": "33.8000",
+          "cumulative_fee": "0.1690000",
+          "fee_source": "CONFIGURED_RESERVE"
         },
         "66d22969a29ae7fb561f62e18857900e6e32938733bb8e335e43b18d3966164e": {
           "intent_id": "66d22969a29ae7fb561f62e18857900e6e32938733bb8e335e43b18d3966164e",
@@ -5354,7 +5355,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-14T23:29:09.630166+09:00",
+    "mixed_updated_at": "2026-12-14T23:30:31.167788+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
