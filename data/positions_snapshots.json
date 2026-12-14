@@ -399,19 +399,7 @@
     },
     "compound_trading_days": 43,
     "cash_snapshot_date": "2026-10-28",
-    "compound_settlements": [],
-    "pending_buy": {
-      "round": 6,
-      "quantity": 586,
-      "target_price": 34.94,
-      "order_date": "2026-12-14",
-      "basis_date": "2026-12-11",
-      "mode": "AG",
-      "buy_threshold": 3.6,
-      "sell_threshold": 3.5,
-      "max_hold_days": 7,
-      "strategy_name": "기본"
-    }
+    "compound_settlements": []
   },
   "JEH": {
     "2_2026-11-12": {
