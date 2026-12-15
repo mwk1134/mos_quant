@@ -1871,8 +1871,8 @@
         ],
         "seed": "39391.44064935742258",
         "reference_seed": "39391.44064935742258",
-        "trading_days": 22,
-        "last_seed_session": "2026-12-14",
+        "trading_days": 23,
+        "last_seed_session": "2026-12-15",
         "settlements": [
           {
             "settlement_date": "2026-12-16",
@@ -5688,7 +5688,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-15T13:54:49.214840+09:00",
+    "mixed_updated_at": "2026-12-15T14:00:18.496570+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
