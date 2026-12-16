@@ -446,14 +446,14 @@
       "max_hold_days": 35,
       "strategy_name": "기본"
     },
-    "available_cash": 508.73958770752,
+    "available_cash": 724.49958770752,
     "processed_seed_dates": [
       "2025-12-22",
       "2026-01-15",
       "2026-10-04"
     ],
-    "as_of_date": "2026-12-15",
-    "compound_seed": 44883.14849786376,
+    "as_of_date": "2026-12-16",
+    "compound_seed": 44893.06049786376,
     "compound_reference_seed": 44850.44449786376,
     "compound_profit_rate": 0.7,
     "compound_loss_rate": 0.2,
@@ -948,22 +948,20 @@
           "notional": "482.2400",
           "fees": "0",
           "position_key": "5_2026-12-04"
+        },
+        "2026-12-16:1254637": {
+          "trade_date": "2026-12-16",
+          "side": "SELL",
+          "quantity": 6,
+          "notional": "215.7600",
+          "fees": "0",
+          "position_key": "6_2026-12-14"
         }
       }
     },
-    "compound_trading_days": 46,
+    "compound_trading_days": 47,
     "cash_snapshot_date": "2026-10-28",
     "compound_settlements": [
-      {
-        "trade_date": "2026-12-09",
-        "settlement_date": "2026-12-16",
-        "pnl": 10.76
-      },
-      {
-        "trade_date": "2026-12-09",
-        "settlement_date": "2026-12-16",
-        "pnl": 3.4
-      },
       {
         "trade_date": "2026-12-11",
         "settlement_date": "2026-12-18",
@@ -973,25 +971,19 @@
         "trade_date": "2026-12-15",
         "settlement_date": "2026-12-22",
         "pnl": -128.96
+      },
+      {
+        "trade_date": "2026-12-16",
+        "settlement_date": "2026-12-23",
+        "pnl": 31.5
       }
     ],
-    "6_2026-12-14": {
-      "mode": "AG",
-      "buy_threshold": 3.6,
-      "sell_threshold": 3.5,
-      "max_hold_days": 7,
-      "strategy_name": "기본",
-      "round": 6,
-      "shares": 6,
-      "buy_price": 30.71,
-      "amount": 184.26
-    },
     "pending_buy": {
-      "round": 6,
-      "quantity": 16,
-      "target_price": 31.23,
-      "order_date": "2026-12-16",
-      "basis_date": "2026-12-15",
+      "round": 5,
+      "quantity": 19,
+      "target_price": 37.27,
+      "order_date": "2026-12-17",
+      "basis_date": "2026-12-16",
       "mode": "AG",
       "buy_threshold": 3.6,
       "sell_threshold": 3.5,
