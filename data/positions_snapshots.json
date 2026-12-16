@@ -6004,6 +6004,25 @@
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
           "cumulative_fee": "0"
+        },
+        "64d0cc15ec5d75c326af34dd909529342abec0c2be9f778c00eeeb06745f0f20": {
+          "intent_id": "64d0cc15ec5d75c326af34dd909529342abec0c2be9f778c00eeeb06745f0f20",
+          "strategy": "R2",
+          "ticker": "SOXL",
+          "side": "SELL",
+          "quantity": 24,
+          "price": "31.19",
+          "order_type": "LOC",
+          "session_date": "2026-12-16",
+          "lot_id": "R2:2026-12-15",
+          "position_key": "R2:2026-12-15",
+          "round": 8,
+          "event": "R2_EXIT",
+          "status": "SENDING",
+          "broker_order_id": null,
+          "cumulative_quantity": 0,
+          "cumulative_notional": "0",
+          "cumulative_fee": "0"
         }
       },
       "last_atr_entry_session": "2026-12-15",
@@ -6056,7 +6075,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-16T18:02:50.538379+09:00",
+    "mixed_updated_at": "2026-12-16T18:02:54.709472+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
