@@ -1000,7 +1000,7 @@
     }
   },
   "KMW2": {
-    "available_cash": 46560.72375,
+    "available_cash": 46595.27015,
     "processed_seed_dates": [],
     "as_of_date": "2026-12-15",
     "compound_seed": 83546.45925811768,
@@ -1278,7 +1278,7 @@
       "initial_cash": "74006",
       "unallocated_cash": "0",
       "atr": {
-        "cash": "36513.96655864257742",
+        "cash": "36548.51295864257742",
         "lots": [
           {
             "lot_id": "ATR:2026-11-30",
@@ -1398,7 +1398,7 @@
           {
             "lot_id": "ATR:2026-12-15",
             "strategy": "ATR",
-            "shares": 1,
+            "shares": 0,
             "entered_shares": 1,
             "entry_date": "2026-12-15",
             "entry_price": "32.6600",
@@ -1414,7 +1414,7 @@
             },
             "round": 1,
             "entry_notional": "32.6600",
-            "remaining_cost": "32.8233000",
+            "remaining_cost": "0E-7",
             "exit_session": "2026-12-16",
             "entry_fee_source": "CONFIGURED_RESERVE"
           }
@@ -5885,11 +5885,12 @@
           "position_key": "ATR:2026-12-15",
           "round": 1,
           "event": "ATR_EXIT",
-          "status": "ACCEPTED",
+          "status": "FILLED",
           "broker_order_id": "1249664",
-          "cumulative_quantity": 0,
-          "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_quantity": 1,
+          "cumulative_notional": "34.7200",
+          "cumulative_fee": "0.1736000",
+          "fee_source": "CONFIGURED_RESERVE"
         },
         "2da2babed290677516ad58516dd5c9e8ec0d0f0c738a22a355cd98e40fffbdb5": {
           "intent_id": "2da2babed290677516ad58516dd5c9e8ec0d0f0c738a22a355cd98e40fffbdb5",
@@ -6116,7 +6117,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-16T23:27:51.158911+09:00",
+    "mixed_updated_at": "2026-12-16T23:30:03.416456+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
