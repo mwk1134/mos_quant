@@ -7204,14 +7204,14 @@
       "max_hold_days": 35,
       "strategy_name": "기본"
     },
-    "available_cash": 1651.1099319458,
+    "available_cash": 677.8299319458,
     "processed_seed_dates": [
       "2026-01-15",
       "2026-06-16"
     ],
-    "as_of_date": "2026-12-18",
+    "as_of_date": "2026-12-21",
     "compound_seed": 5886.2078768005385,
-    "compound_reference_seed": 5661.108876800538,
+    "compound_reference_seed": 5886.2078768005385,
     "compound_profit_rate": 0.7,
     "compound_loss_rate": 0.2,
     "ma_alignment_switch_enabled": false,
@@ -7711,10 +7711,19 @@
           "fees": "0",
           "position_key": "6_2026-12-18",
           "recommended_quantity": 22
+        },
+        "2026-12-21:125227": {
+          "trade_date": "2026-12-21",
+          "side": "BUY",
+          "quantity": 22,
+          "notional": "973.2800",
+          "fees": "0",
+          "position_key": "7_2026-12-21",
+          "recommended_quantity": 22
         }
       }
     },
-    "compound_trading_days": 49,
+    "compound_trading_days": 50,
     "cash_snapshot_date": "2026-10-28",
     "compound_settlements": [
       {
@@ -7744,12 +7753,23 @@
       "buy_price": 45.27,
       "amount": 995.94
     },
-    "pending_buy": {
+    "7_2026-12-21": {
+      "mode": "AG",
+      "buy_threshold": 3.6,
+      "sell_threshold": 3.5,
+      "max_hold_days": 7,
+      "strategy_name": "기본",
       "round": 7,
-      "quantity": 22,
-      "target_price": 46.9,
-      "order_date": "2026-12-21",
-      "basis_date": "2026-12-18",
+      "shares": 22,
+      "buy_price": 44.24,
+      "amount": 973.28
+    },
+    "pending_buy": {
+      "round": 8,
+      "quantity": 2,
+      "target_price": 45.82,
+      "order_date": "2026-12-22",
+      "basis_date": "2026-12-21",
       "mode": "AG",
       "buy_threshold": 3.6,
       "sell_threshold": 3.5,
