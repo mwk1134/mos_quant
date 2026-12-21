@@ -995,7 +995,7 @@
     }
   },
   "KMW2": {
-    "available_cash": 47943.3925,
+    "available_cash": 47987.75955,
     "processed_seed_dates": [],
     "as_of_date": "2026-12-18",
     "compound_seed": 83546.45925811768,
@@ -1273,7 +1273,7 @@
       "initial_cash": "74006",
       "unallocated_cash": "0",
       "atr": {
-        "cash": "36511.07410864257742",
+        "cash": "36555.44115864257742",
         "lots": [
           {
             "lot_id": "ATR:2026-11-30",
@@ -1462,7 +1462,7 @@
           {
             "lot_id": "ATR:2026-12-18",
             "strategy": "ATR",
-            "shares": 1,
+            "shares": 0,
             "entered_shares": 1,
             "entry_date": "2026-12-18",
             "entry_price": "43.2500",
@@ -1478,7 +1478,7 @@
             },
             "round": 1,
             "entry_notional": "43.2500",
-            "remaining_cost": "43.4662500",
+            "remaining_cost": "0E-7",
             "exit_session": "2026-12-21",
             "entry_fee_source": "CONFIGURED_RESERVE"
           }
@@ -6886,11 +6886,12 @@
           "position_key": "ATR:2026-12-18",
           "round": 1,
           "event": "ATR_EXIT",
-          "status": "ACCEPTED",
+          "status": "FILLED",
           "broker_order_id": "112581",
-          "cumulative_quantity": 0,
-          "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_quantity": 1,
+          "cumulative_notional": "44.5900",
+          "cumulative_fee": "0.2229500",
+          "fee_source": "CONFIGURED_RESERVE"
         },
         "b634aefdd5812ca24dca0d0590c4a650f7c974ecd26e68011c576b2131d12e7d": {
           "intent_id": "b634aefdd5812ca24dca0d0590c4a650f7c974ecd26e68011c576b2131d12e7d",
@@ -7100,7 +7101,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-21T22:52:43.956748+09:00",
+    "mixed_updated_at": "2026-12-22T00:13:36.342402+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
