@@ -1002,7 +1002,7 @@
     }
   },
   "KMW2": {
-    "available_cash": 41096.27355,
+    "available_cash": 40444.4808,
     "processed_seed_dates": [],
     "as_of_date": "2026-12-22",
     "compound_seed": 83546.45925811768,
@@ -1492,7 +1492,7 @@
         ]
       },
       "r2": {
-        "cash": "4540.83239135742258",
+        "cash": "3889.03964135742258",
         "lots": [
           {
             "lot_id": "R2:2026-11-12",
@@ -2079,6 +2079,41 @@
             "round": 7,
             "entry_notional": "6857.2000",
             "remaining_cost": "6891.4860000",
+            "entry_fee_source": "CONFIGURED_RESERVE"
+          },
+          {
+            "lot_id": "R2:2026-12-22",
+            "strategy": "R2",
+            "shares": 17,
+            "entered_shares": 17,
+            "entry_date": "2026-12-22",
+            "entry_price": "38.1500",
+            "entry_fee": "3.2427500",
+            "frozen_rules": {
+              "buy_multiplier": "1.036",
+              "sell_multiplier": "1.035",
+              "max_holding_days": 7,
+              "round_weights": [
+                "0.062",
+                "0.134",
+                "0.118",
+                "0.148",
+                "0.15",
+                "0.182",
+                "0.186",
+                "0.02"
+              ],
+              "profit_reflection_rate": "0.72",
+              "loss_reflection_rate": "0.213",
+              "reference_seed_renewal_days": 10,
+              "settlement_delay_days": 7,
+              "mode": "AG",
+              "ma_aligned": false,
+              "strategy_id": "dongpa_modified"
+            },
+            "round": 8,
+            "entry_notional": "648.5500",
+            "remaining_cost": "651.7927500",
             "entry_fee_source": "CONFIGURED_RESERVE"
           }
         ],
@@ -7115,11 +7150,17 @@
           "position_key": "R2:2026-11-12",
           "round": 1,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "729658",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_fee": "0",
+          "auction_expiry": {
+            "basis": "COMPLETED_SESSION_NO_FINAL_FILL",
+            "history_started_at": "2026-12-23T06:16:54.287477+09:00",
+            "observed_at": "2026-12-23T06:16:54.287477+09:00",
+            "cumulative_quantity": 0
+          }
         },
         "dc842579a3bedb3307b8a1edcc6d23f555f91233f7ae33fdaef7404c7b8a5b2d": {
           "intent_id": "dc842579a3bedb3307b8a1edcc6d23f555f91233f7ae33fdaef7404c7b8a5b2d",
@@ -7134,11 +7175,17 @@
           "position_key": "R2:2026-11-13",
           "round": 2,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "729814",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_fee": "0",
+          "auction_expiry": {
+            "basis": "COMPLETED_SESSION_NO_FINAL_FILL",
+            "history_started_at": "2026-12-23T06:16:54.287477+09:00",
+            "observed_at": "2026-12-23T06:16:54.287477+09:00",
+            "cumulative_quantity": 0
+          }
         },
         "c354c92a636a6861ce64d490fd1eb8b9b8b39ad22bb3b5e33337d18823fc78e8": {
           "intent_id": "c354c92a636a6861ce64d490fd1eb8b9b8b39ad22bb3b5e33337d18823fc78e8",
@@ -7153,11 +7200,17 @@
           "position_key": "R2:2026-11-16",
           "round": 3,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "729960",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_fee": "0",
+          "auction_expiry": {
+            "basis": "COMPLETED_SESSION_NO_FINAL_FILL",
+            "history_started_at": "2026-12-23T06:16:54.287477+09:00",
+            "observed_at": "2026-12-23T06:16:54.287477+09:00",
+            "cumulative_quantity": 0
+          }
         },
         "28d7d9f4554ab7dee681b4ee2632e5eb7c8d5d894acdce55d92278e24657986a": {
           "intent_id": "28d7d9f4554ab7dee681b4ee2632e5eb7c8d5d894acdce55d92278e24657986a",
@@ -7172,11 +7225,17 @@
           "position_key": "R2:2026-11-17",
           "round": 4,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "730090",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_fee": "0",
+          "auction_expiry": {
+            "basis": "COMPLETED_SESSION_NO_FINAL_FILL",
+            "history_started_at": "2026-12-23T06:16:54.287477+09:00",
+            "observed_at": "2026-12-23T06:16:54.287477+09:00",
+            "cumulative_quantity": 0
+          }
         },
         "b2be8edc34b72c6794e5df0b7c96494c60ddce84f495be440d8c4b88e31e2196": {
           "intent_id": "b2be8edc34b72c6794e5df0b7c96494c60ddce84f495be440d8c4b88e31e2196",
@@ -7191,11 +7250,17 @@
           "position_key": "R2:2026-11-18",
           "round": 5,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "730231",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_fee": "0",
+          "auction_expiry": {
+            "basis": "COMPLETED_SESSION_NO_FINAL_FILL",
+            "history_started_at": "2026-12-23T06:16:54.287477+09:00",
+            "observed_at": "2026-12-23T06:16:54.287477+09:00",
+            "cumulative_quantity": 0
+          }
         },
         "44d8ec4c56da13166d768224aa209f3a9bf0e4fae53ff899e76a16ee70d9437e": {
           "intent_id": "44d8ec4c56da13166d768224aa209f3a9bf0e4fae53ff899e76a16ee70d9437e",
@@ -7210,11 +7275,17 @@
           "position_key": "R2:2026-12-18",
           "round": 6,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "730342",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_fee": "0",
+          "auction_expiry": {
+            "basis": "COMPLETED_SESSION_NO_FINAL_FILL",
+            "history_started_at": "2026-12-23T06:16:54.287477+09:00",
+            "observed_at": "2026-12-23T06:16:54.287477+09:00",
+            "cumulative_quantity": 0
+          }
         },
         "df4012c97fbda6b10545bd21a6863c08a79212992592d17c70c1acb3df90416b": {
           "intent_id": "df4012c97fbda6b10545bd21a6863c08a79212992592d17c70c1acb3df90416b",
@@ -7229,11 +7300,17 @@
           "position_key": "R2:2026-12-21",
           "round": 7,
           "event": "R2_EXIT",
-          "status": "ACCEPTED",
+          "status": "CANCELLED",
           "broker_order_id": "730426",
           "cumulative_quantity": 0,
           "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_fee": "0",
+          "auction_expiry": {
+            "basis": "COMPLETED_SESSION_NO_FINAL_FILL",
+            "history_started_at": "2026-12-23T06:16:54.287477+09:00",
+            "observed_at": "2026-12-23T06:16:54.287477+09:00",
+            "cumulative_quantity": 0
+          }
         },
         "bc6b5246541cc1ae867517cc5897e87dc03524b330f51ebd7bc9f16f63198058": {
           "intent_id": "bc6b5246541cc1ae867517cc5897e87dc03524b330f51ebd7bc9f16f63198058",
@@ -7270,11 +7347,12 @@
             "ma_aligned": false,
             "strategy_id": "dongpa_modified"
           },
-          "status": "ACCEPTED",
+          "status": "FILLED",
           "broker_order_id": "730513",
-          "cumulative_quantity": 0,
-          "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_quantity": 17,
+          "cumulative_notional": "648.5500",
+          "cumulative_fee": "3.2427500",
+          "fee_source": "CONFIGURED_RESERVE"
         }
       },
       "last_atr_entry_session": "2026-12-18",
@@ -7330,7 +7408,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-23T06:00:25.463900+09:00",
+    "mixed_updated_at": "2026-12-23T06:16:54.287477+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
