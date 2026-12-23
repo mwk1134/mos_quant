@@ -7324,29 +7324,27 @@
       "unallocated_cost_cash": "292.7528500",
       "fee_source": "configured_reserve",
       "atr_breakout_test": {
-        "id": "1539a28524795988f72355e4e12a9057b1a5f722acb9a735",
-        "owner_boot_id": "d894b696bff165b7c4b4c9c781a1f899869c0a5e58514bf2",
-        "session_date": "2026-12-22",
+        "id": "bef8d9a87ea9cc58beb18a525847d6df70f9a0c884233e2c",
+        "owner_boot_id": "3e67bab92bdf7aa896fe2e7226567a64a1ad22f8a123aa09",
+        "session_date": "2026-12-23",
         "breakout_pct": "1.5",
-        "status": "EXPIRED",
-        "armed_at": "2026-12-22T15:25:37.362307+09:00",
+        "status": "ARMED",
+        "armed_at": "2026-12-23T15:22:02.938507+09:00",
         "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
         "order_type": "MARKET",
         "target_slippage_pct": "0.10",
         "dispatch_reservation": {
-          "intent_id": "7e7c91a8792eec24434318d08bf23c8f12aa4118241218f36ad86068cf9d31d7",
-          "test_id": "1539a28524795988f72355e4e12a9057b1a5f722acb9a735",
-          "owner_boot_id": "d894b696bff165b7c4b4c9c781a1f899869c0a5e58514bf2",
+          "intent_id": "5a8d8c9f55cbc39ba2ff2d5a381a2f52e0a5da6bea768216ead406f0b2bbe322",
+          "test_id": "bef8d9a87ea9cc58beb18a525847d6df70f9a0c884233e2c",
+          "owner_boot_id": "3e67bab92bdf7aa896fe2e7226567a64a1ad22f8a123aa09",
           "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
-          "session_date": "2026-12-22",
+          "session_date": "2026-12-23",
           "order_type": "MARKET",
           "ticker": "SOXL",
           "quantity": 1,
           "side": "BUY"
         },
-        "until_atr70": true,
-        "ended_at": "2026-12-23T06:00:04.779691+09:00",
-        "reason": "TARGET_SESSION_ENDED"
+        "until_atr70": true
       },
       "monthly_preparation": {
         "session_date": "2026-12-02",
@@ -7355,7 +7353,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-23T14:40:14.918690+09:00",
+    "mixed_updated_at": "2026-12-23T15:22:02.938507+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
