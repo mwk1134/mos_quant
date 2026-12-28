@@ -8409,7 +8409,7 @@
       "2026-01-15",
       "2026-06-16"
     ],
-    "as_of_date": "2026-12-24",
+    "as_of_date": "2026-12-28",
     "compound_seed": 5976.4398768005385,
     "compound_reference_seed": 5886.2078768005385,
     "compound_profit_rate": 0.7,
@@ -8949,7 +8949,7 @@
         }
       }
     },
-    "compound_trading_days": 53,
+    "compound_trading_days": 54,
     "cash_snapshot_date": "2026-10-28",
     "compound_settlements": [
       {
