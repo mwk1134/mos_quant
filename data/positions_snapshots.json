@@ -1004,7 +1004,7 @@
     }
   },
   "KMW2": {
-    "available_cash": 40344.0063,
+    "available_cash": 40381.84615,
     "processed_seed_dates": [],
     "as_of_date": "2026-12-28",
     "compound_seed": 83546.45925811768,
@@ -1282,7 +1282,7 @@
       "initial_cash": "74006",
       "unallocated_cash": "0",
       "atr": {
-        "cash": "36517.83405864257742",
+        "cash": "36555.67390864257742",
         "lots": [
           {
             "lot_id": "ATR:2026-11-30",
@@ -1494,7 +1494,7 @@
           {
             "lot_id": "ATR:2026-12-28",
             "strategy": "ATR",
-            "shares": 1,
+            "shares": 0,
             "entered_shares": 1,
             "entry_date": "2026-12-28",
             "entry_price": "37.4200",
@@ -1510,7 +1510,7 @@
             },
             "round": 1,
             "entry_notional": "37.4200",
-            "remaining_cost": "37.6071000",
+            "remaining_cost": "0E-7",
             "exit_session": "2026-12-29",
             "entry_fee_source": "CONFIGURED_RESERVE"
           }
@@ -8102,11 +8102,12 @@
           "position_key": "ATR:2026-12-28",
           "round": 1,
           "event": "ATR_EXIT",
-          "status": "ACCEPTED",
+          "status": "FILLED",
           "broker_order_id": "733771",
-          "cumulative_quantity": 0,
-          "cumulative_notional": "0",
-          "cumulative_fee": "0"
+          "cumulative_quantity": 1,
+          "cumulative_notional": "38.0300",
+          "cumulative_fee": "0.1901500",
+          "fee_source": "CONFIGURED_RESERVE"
         },
         "3c8f95722153b4e7f1fecf65dfe2e444df6317731884a5103d92aae2f0d7b20e": {
           "intent_id": "3c8f95722153b4e7f1fecf65dfe2e444df6317731884a5103d92aae2f0d7b20e",
@@ -8312,7 +8313,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-29T22:37:15.767573+09:00",
+    "mixed_updated_at": "2026-12-29T23:30:06.342302+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
