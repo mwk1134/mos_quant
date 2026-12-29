@@ -9028,7 +9028,7 @@
     "processed_seed_dates": [
       "2026-09-15"
     ],
-    "as_of_date": "2026-12-28",
+    "as_of_date": "2026-12-29",
     "compound_seed": 22763.580956603997,
     "compound_reference_seed": 22722.756956603997,
     "compound_profit_rate": 0.7,
@@ -9551,7 +9551,7 @@
         }
       }
     },
-    "compound_trading_days": 53,
+    "compound_trading_days": 54,
     "cash_snapshot_date": "2026-10-28",
     "compound_settlements": [],
     "6_2026-12-18": {
