@@ -2177,39 +2177,11 @@
             "entry_fee_source": "CONFIGURED_RESERVE"
           }
         ],
-        "seed": "40718.80910565742258",
+        "seed": "40737.27926565742258",
         "reference_seed": "40718.80910565742258",
-        "trading_days": 32,
-        "last_seed_session": "2026-12-29",
-        "settlements": [
-          {
-            "settlement_date": "2026-12-30",
-            "profit_loss": "25.6530000",
-            "frozen_rules": {
-              "buy_multiplier": "1.036",
-              "sell_multiplier": "1.035",
-              "max_holding_days": 7,
-              "round_weights": [
-                "0.062",
-                "0.134",
-                "0.118",
-                "0.148",
-                "0.15",
-                "0.182",
-                "0.186",
-                "0.02"
-              ],
-              "profit_reflection_rate": "0.72",
-              "loss_reflection_rate": "0.213",
-              "reference_seed_renewal_days": 10,
-              "settlement_delay_days": 7,
-              "mode": "AG",
-              "ma_aligned": false,
-              "strategy_id": "dongpa_modified"
-            },
-            "sale_intent_id": "644c437baad7eedb07cc5676c61d06517338ba8dff61f8a63d558e03dc99c397"
-          }
-        ],
+        "trading_days": 33,
+        "last_seed_session": "2026-12-30",
+        "settlements": [],
         "mode": "SF"
       },
       "orders": {
@@ -7583,7 +7555,8 @@
           "cumulative_notional": "680.8500",
           "cumulative_fee": "3.4042500",
           "realized_profit_loss": "25.6530000",
-          "fee_source": "CONFIGURED_RESERVE"
+          "fee_source": "CONFIGURED_RESERVE",
+          "pnl_settled": true
         },
         "d70afb49412a579d59e902cd65eb28b8bb87f3634625b44dfa0da525d5ce4899": {
           "intent_id": "d70afb49412a579d59e902cd65eb28b8bb87f3634625b44dfa0da525d5ce4899",
@@ -8361,7 +8334,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-30T13:55:02.953523+09:00",
+    "mixed_updated_at": "2026-12-30T14:00:19.325507+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
