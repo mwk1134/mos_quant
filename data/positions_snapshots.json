@@ -8544,29 +8544,27 @@
       "unallocated_cost_cash": "292.7528500",
       "fee_source": "configured_reserve",
       "atr_breakout_test": {
-        "id": "479e62071a9844344f3abdf492c078a9af70ce3ec570e3a5",
+        "id": "cdc57e46d428b05d9095d04823cc5ca7e5e471895affe3aa",
         "owner_boot_id": "8fc10a316d5b5d48625cea64987450ef7a1d8e6105ae5b88",
-        "session_date": "2026-12-30",
+        "session_date": "2026-12-31",
         "breakout_pct": "1.5",
-        "status": "EXPIRED",
-        "armed_at": "2026-12-30T10:19:08.778868+09:00",
+        "status": "ARMED",
+        "armed_at": "2026-12-31T15:20:23.280948+09:00",
         "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
         "order_type": "MARKET",
         "target_slippage_pct": "0.10",
         "dispatch_reservation": {
-          "intent_id": "15cb26fac9bf374d626acfdd4b20fd7951324b80d0d6c0701b60626f946807b9",
-          "test_id": "479e62071a9844344f3abdf492c078a9af70ce3ec570e3a5",
+          "intent_id": "6eb9b937c2dd932feab63032fb51ad6d877860a49fed990a1a784fd344f046a6",
+          "test_id": "cdc57e46d428b05d9095d04823cc5ca7e5e471895affe3aa",
           "owner_boot_id": "8fc10a316d5b5d48625cea64987450ef7a1d8e6105ae5b88",
           "account_fingerprint": "507b3d957d4a6383209e41e35ed1c34f2ea3b76f078c905777e15410709dee99",
-          "session_date": "2026-12-30",
+          "session_date": "2026-12-31",
           "order_type": "MARKET",
           "ticker": "SOXL",
           "quantity": 1,
           "side": "BUY"
         },
-        "until_atr70": true,
-        "ended_at": "2026-12-31T06:00:01.222663+09:00",
-        "reason": "TARGET_SESSION_ENDED"
+        "until_atr70": true
       },
       "monthly_preparation": {
         "session_date": "2026-12-02",
@@ -8575,7 +8573,7 @@
         "valuation_price": "45.66999816894531"
       }
     },
-    "mixed_updated_at": "2026-12-31T15:11:01.386378+09:00",
+    "mixed_updated_at": "2026-12-31T15:20:23.280948+09:00",
     "atr70_r2_status": {
       "state": "ACTIVE",
       "checked_at": "2026-11-12T09:24:40.189724+09:00",
